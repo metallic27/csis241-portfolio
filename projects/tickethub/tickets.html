@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Tickets — Select Seats</title>
+  <link rel="stylesheet" href="tickets.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Top nav to go back to the main concert list -->
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html" class="brand">Ticket<span class="hub">Hub</span></a>
+      <div class="nav-links">
+        <a href="index.html">Concerts</a>
+        <a href="tickets.html" aria-current="page">Tickets</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Concert banner updated by script.js based on URL -->
+  <section class="concert-banner" aria-labelledby="banner-artist">
+    <div class="banner-inner">
+      <img
+        id="banner-image"
+        src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=80"
+        alt="Featured concert artist"
+      >
+      <div class="banner-info">
+        <span id="banner-tour" class="banner-badge">Live in Concert</span>
+        <h1 id="banner-artist">Burna Boy</h1>
+        <p id="banner-datetime" class="banner-datetime">Friday, January 15, 2027 • 7:30 PM</p>
+        <p class="banner-venue">The Horizon Arena • 4500 Concert Way, Minneapolis, MN</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two-column layout: map on the left, ticket cart on the right -->
+  <main class="booking-grid">
+    <section class="map-box" aria-labelledby="map-title">
+      <h2 id="map-title">Select a Section</h2>
+
+      <!-- Clickable arena sections storing name and price in data attributes -->
+      <div class="arena-map">
+        <div class="stage">STAGE</div>
+
+        <button type="button" class="sec left" data-name="Sec 101" data-price="85">Sec 101<br>$85</button>
+        <button type="button" class="sec floor" data-name="VIP Floor" data-price="130">VIP Floor<br>$130</button>
+        <button type="button" class="sec right" data-name="Sec 102" data-price="85">Sec 102<br>$85</button>
+        <button type="button" class="sec rear" data-name="Lower Bowl 103" data-price="65">Sec 103<br>$65</button>
+        <button type="button" class="sec rear" data-name="Balcony 201" data-price="45" disabled>Balcony 201 (Sold Out)</button>
+      </div>
+
+      <p id="map-readout">Hover or click a section on the map.</p>
+
+      <div class="disclaimer">
+        <hr>
+        <h3>Disclaimer</h3>
+        <p>Tickets are available for purchase up until the day of the concert.</p>
+        <p>By purchasing tickets, you agree to our terms and conditions.</p>
+        <p>Ticket prices are subject to change without notice, and refunds are only available for cancellations made within 24 hours of purchase.</p>
+      </div>
+    </section>
+
+    <!-- Sidebar cart updated dynamically by JS -->
+    <aside aria-labelledby="cart-title">
+      <div class="ticket-cart-content">
+        <h2 id="cart-title">Your Tickets</h2>
+        <hr>
+        <ul id="ticket-list"></ul>
+        <p>Total: $<span id="ticket-total">0.00</span></p>
+        <hr>
+        <button type="button" id="confirm-button">Confirm</button>
+        <p id="cart-message"></p>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

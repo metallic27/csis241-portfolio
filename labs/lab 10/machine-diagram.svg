@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" role="img">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#574436"/><stop offset="1" stop-color="#251b17"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ae8456"/><stop offset=".43" stop-color="#6c4c33"/><stop offset="1" stop-color="#473226"/></linearGradient>
+    <linearGradient id="glow"><stop stop-color="#ffe5a0"/><stop offset="1" stop-color="#fd942d"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect x="4" y="7" width="512" height="196" rx="12" fill="url(#frame)" stroke="#8c6745" stroke-width="2"/>
+  <path d="M21 36h478M21 172h478" stroke="#a67e50" stroke-opacity=".6" stroke-dasharray="5 5"/>
+  <rect x="27" y="72" width="466" height="79" rx="9" fill="#201b17" stroke="#5a4534"/>
+  <path d="M36 131h449" stroke="#342820" stroke-width="13" stroke-linecap="round"/>
+  <path d="M36 131h449" stroke="#8d6c47" stroke-width="2" stroke-dasharray="8 13"/>
+  <g fill="#2d2924" stroke="#b28a55" stroke-width="2"><rect x="52" y="86" width="97" height="39" rx="6"/><rect x="205" y="78" width="109" height="53" rx="7"/><rect x="369" y="86" width="97" height="39" rx="6"/></g>
+  <path d="M74 86V69h55v17M229 78V56h62v22M392 86V69h55v17" fill="none" stroke="#9d7f56" stroke-width="5"/>
+  <g fill="url(#metal)" stroke="#d5ab73" stroke-width="1.5"><rect x="62" y="92" width="78" height="27" rx="4"/><rect x="215" y="85" width="90" height="39" rx="4"/><rect x="379" y="92" width="78" height="27" rx="4"/></g>
+  <g fill="none" stroke="url(#glow)" stroke-width="3"><path d="M147 108h53"/><path d="M315 108h48"/></g>
+  <g fill="#ffb64a"><path d="M196 101l9 7-9 7z"/><path d="M359 101l9 7-9 7z"/></g>
+  <circle cx="260" cy="105" r="17" fill="#1d1815" stroke="#d7aa6b" stroke-width="3"/>
+  <g transform="translate(260 105)" fill="#d4a467"><path d="M-5-16h10v9H-5zM-5 7h10v9H-5zM7-5h9V5H7zM-16-5h9V5h-9z"/></g>
+  <circle cx="260" cy="105" r="6" fill="#ffce7c"/><circle cx="260" cy="105" r="13" fill="#ffb84f" opacity=".23" filter="url(#soft)"/>
+  <g fill="#d2ad7d" font-family="monospace" font-size="10" letter-spacing="1"><text x="100" y="51" text-anchor="middle">INPUT BELT</text><text x="260" y="42" text-anchor="middle">ASSEMBLER</text><text x="418" y="51" text-anchor="middle">OUTPUT BELT</text></g>
+  <g fill="#e7c294" font-family="monospace" font-size="10"><text x="27" y="189">MACHINE LINE 07 — ROTOR ASSEMBLY</text><text x="492" y="189" text-anchor="end">SCHEMATIC / 09</text></g>
+  <g fill="#e5a962"><circle cx="28" cy="26" r="3"/><circle cx="492" cy="26" r="3"/></g>
+</svg>

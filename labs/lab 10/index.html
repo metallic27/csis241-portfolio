@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COPPERLINE | Production Control</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="identity">
+        <div class="identity-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <p class="eyebrow">COPPERLINE / INDUSTRIAL OPERATIONS</p>
+          <h1>Production Control</h1>
+        </div>
+      </div>
+      <div class="header-meta">
+        <div class="pill"><span class="light light-green" aria-hidden="true"></span> GRID ONLINE</div>
+        <p class="station-id">PLANT 04 <span>/</span> BAY 09</p>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <section class="hero panel" aria-labelledby="line-heading">
+        <div class="panel-overline"><span class="micro-light" aria-hidden="true"></span> ASSEMBLY LINE 07 <span class="overline-spacer"></span> FEED STABLE</div>
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow muted">ACTIVE PRODUCTION CONTRACT</p>
+            <h2 id="line-heading">Rotor Assembly</h2>
+            <p class="hero-description">Three stages. One conveyor network. A frankly unreasonable number of rotors.</p>
+            <div class="line-tag"><span class="light light-amber" aria-hidden="true"></span> SHIFT B / MANUAL TELEMETRY</div>
+          </div>
+          <div class="hero-diagram">
+            <img src="machine-diagram.svg" width="520" height="210">
+          </div>
+        </div>
+        <div class="hero-footer">
+          <div><span class="footer-label">INPUT</span><strong>Iron Rods</strong></div>
+          <div class="chevrons" aria-hidden="true">› › ›</div>
+          <div><span class="footer-label">MACHINE</span><strong>Assembler Mk. II</strong></div>
+          <div class="chevrons" aria-hidden="true">› › ›</div>
+          <div><span class="footer-label">OUTPUT</span><strong>Rotors</strong></div>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Shift production measurements">
+        <div class="metric panel">
+          <p class="metric-label">TARGET RATE</p>
+          <div class="metric-value">60 <span>/ min</span></div>
+          <p class="metric-foot">Production plan <span>●</span> SHIFT B</p>
+        </div>
+        <div class="metric panel">
+          <p class="metric-label">ACTUAL RATE</p>
+          <div class="metric-value">48 <span>/ min</span></div>
+          <p class="metric-foot">Measured at output belt <span>●</span> LIVE SAMPLE</p>
+        </div>
+        <div class="metric panel metric-radar">
+          <p class="metric-label">EFFICIENCY CHECK</p>
+          <div class="efficiency-display"><div class="ring"><span>?</span></div><div><strong>AWAITING<br>CALCULATION</strong><small>Check the JavaScript Console</small></div></div>
+        </div>
+      </section>
+
+      <div class="lower-grid">
+        <section class="panel controls" aria-labelledby="controls-heading">
+          <div class="section-top"><div><p class="eyebrow muted">CONTROL DECK / 01</p><h2 id="controls-heading">Power Modes</h2></div><span class="mini-badge">REMOTE TERMINAL</span></div>
+          <p class="section-description">Select a mode to change the machine's power draw. Controls require activation.</p>
+          <div class="buttons">
+            <button type="button" class="machine-button eco" id="eco-button"><span class="button-glint" aria-hidden="true"></span><span class="button-dot" aria-hidden="true"></span><span class="button-text">ECO</span><span class="button-sub">LOW DRAW</span></button>
+            <button type="button" class="machine-button standard" id="standard-button"><span class="button-glint" aria-hidden="true"></span><span class="button-dot" aria-hidden="true"></span><span class="button-text">STANDARD</span><span class="button-sub">BALANCED</span></button>
+            <button type="button" class="machine-button overclock" id="overclock-button"><span class="button-glint" aria-hidden="true"></span><span class="button-dot" aria-hidden="true"></span><span class="button-text">OVERCLOCK</span><span class="button-sub">HIGH DRAW</span></button>
+          </div>
+          <p class="microcopy">MODE SELECTION · CONTROL OUTPUT ROUTED TO LOCAL STATUS PANEL</p>
+        </section>
+
+        <section class="panel status" aria-labelledby="status-heading">
+          <div class="section-top"><div><p class="eyebrow muted">CONTROL DECK / 02</p><h2 id="status-heading">Machine Status</h2></div><span class="mini-badge outlined">LINE 07</span></div>
+          <div class="status-bezel">
+            <div class="status-title">OPERATING MODE <span>STATUS</span></div>
+            <div class="status-result" aria-live="polite"><span id="mode-light" class="large-light" data-mode="standby" aria-hidden="true"></span><strong id="mode-readout">STANDBY</strong></div>
+            <div class="power-row"><span>POWER DRAW</span><strong id="power-readout">0 MW</strong></div>
+          </div>
+          <div class="status-foot"><span class="light light-green" aria-hidden="true"></span><span>Safety interlock</span><strong>ENGAGED</strong></div>
+        </section>
+      </div>
+
+      <footer class="footer"><span>COPPERLINE SYSTEMS <span class="asterisk">✳</span> ASSEMBLY CONTROL</span><span>TELEMETRY VERSION 0.7.2</span><span>AUTHORIZED OPERATORS ONLY</span></footer>
+    </main>
+  </div>
+  <!-- Proficient: connect your repaired script.js immediately before the closing body tag. -->
+   <script src="script.js"></script>
+</body>
+</html>

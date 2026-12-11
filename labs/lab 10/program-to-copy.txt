@@ -1,0 +1,18 @@
+// COPPERLINE // Production telemetry
+// The shift plan expects 60 rotors per minute.
+// The output belt counted 48 rotors per minute.
+// Expected after repair: RUNNING, 48 / 60, 80% efficiency.
+
+const product = "Rotors";
+const targetPerMinute = 60;
+const actualPerMinute = 48;
+
+const lineStatus = "STANDBY";
+lineStatus = "RUNNING";
+
+const efficiency = Math.round(targetPerMinute / actualPerMinute * 100);
+
+console.log("Product:", product);
+console.log("Line status:", lineStatus);
+console.log("Output:", actualPerMinute, "/", targetPerMinute, "per minute");
+console.log("Efficiency:", efficiency + "%");

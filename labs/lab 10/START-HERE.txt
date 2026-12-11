@@ -1,0 +1,22 @@
+COPPERLINE — FACTORY OPERATIONS / LAB 10
+
+1. Extract this ZIP. Keep all files in one folder.
+2. Copy program-to-copy.txt into a NEW file named script.js.
+3. Open debug.html in Chrome. Press F12 > Console and refresh.
+   Basic: diagnose TWO bugs. Fix the crash first, then the wrong efficiency.
+   Record both in BUG-REPORT.txt.
+4. Proficient: open index.html, and add <script src="script.js"></script>
+   immediately before </body>. Perform the manual accessibility checks
+   from your lab handout. The mode buttons don't respond until Advanced;
+   for now, use Tab to test reachability and visible focus.
+   Add the check results to BUG-REPORT.txt and
+   log the same findings as variables in script.js.
+5. Advanced: append advanced-starter.txt to script.js and complete its
+   if / else if / else. Open index.html and test all THREE buttons; record the results.
+
+Notes:
+- You do not need a server or Node.js.
+- The dashboard's buttons are intentionally not wired up in the starter.
+- A Console log does not change what appears on the webpage.
+- All starter code and images are local. There are no external dependencies.
+- Do not upload your finished script.js back into the starter ZIP.

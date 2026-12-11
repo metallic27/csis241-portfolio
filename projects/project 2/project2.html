@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>the first great project!</title>
+</head>
+<body>
+
+  <header>
+    <h1>Projects &amp; Labs</h1>
+    <hr>
+    <nav>
+      <a href="main.html">About Me</a>
+      <a href="project2.html" aria-current="page">Tech Projects</a>
+      <a href="contacts.html">Contact</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <div class="status-banner" role="region" aria-label="Availability Status">
+      <p><strong>Current Status:</strong> Open to Summer 2027 IT &amp; Cybersecurity internships in Fargo-Moorhead. <a href="contacts.html">Get in touch</a>.</p>
+    </div>
+
+    <section class="hero-banner">
+      <h2>Cybersecurity &amp; Computer Science Student</h2>
+      <p>Building resilient home lab infrastructure, accessible web interfaces, and hands-on security projects at MSUM.</p>
+    </section>
+
+    <section id="connect">
+      <h2>Projects &amp; Quick Contact</h2>
+      <div class="grid-container">
+        <div class="grid-card span-all">
+          <h3>Featured: Home Lab Server &amp; Virtualization</h3>
+          <p>Configured an old desktop into a central home server for cross-device file synchronization and remote VM access. Built out Debian virtual machines using Tailscale mesh networking and Splashtop for secure remote administration.</p>
+        </div>
+        <svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-labelledby="shield-title">
+        <title id="shield-title">Cybersecurity Shield Badge</title>
+         <path d="M60 10 L100 28 V60 C100 88 60 110 60 110 C60 110 20 88 20 60 V28 Z" fill="#1e3a8a" stroke="#0f172a" stroke-width="4"/>
+        <polyline points="42,60 55,73 80,46" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <div class="grid-card">
+          <h3>T-Pot Honeypot &amp; Threat Monitoring</h3>
+          <p>Deployed a T-Pot honeypot on a Debian VM with custom router port forwarding to capture and inspect live inbound network probes through Kibana dashboards.</p>
+        </div>
+
+        <div class="grid-card">
+          <h3>Certification: Information Security Core Skills in the Age of AI</h3>
+          <p>Earned my Certificate of Completion covering core information security principles, AI-era threat landscapes, and defensive security practices.</p>
+        </div>
+
+        <div class="grid-card">
+          <h3>CSIS 241 &amp; Security Labs</h3>
+          <p>Built semantic HTML/CSS layouts, Python utilities, and hands-on cyber range exercises covering Nmap scanning, Wireshark packet analysis, and iptables firewall rules.</p>
+        </div>
+
+    </section>
+    <hr>
+
+    <!-- Lab 8: Shrink Ray Section -->
+    <section id="shrink-ray">
+      <h2>Lab 8: Shrink Ray</h2>
+      <div class="shrink-ray-container">
+        <article class="shrink-ray-card">
+          <h3>Adaptive Layout</h3>
+          <p>CSS Grid adjusts smoothly between mobile, tablet, and widescreen layouts.</p>
+        </article>
+
+        <article class="shrink-ray-card">
+          <h3>Flexible Sizing</h3>
+          <p>Using a percentage width combined with a pixel max-width prevents horizontal overflow.</p>
+        </article>
+
+        <article class="shrink-ray-card">
+          <h3>Media Queries</h3>
+          <p>Breakpoints redefine the grid column template at 768px and 1200px viewports.</p>
+        </article>
+      </div>
+    </section>
+    <hr>
+
+    <section id="ux-review">
+      <h2>UX Review</h2>
+      <table border="1" cellpadding="6" style="border-collapse: collapse; margin-top: 15px;">
+        <tr>
+          <th>Lens</th>
+          <th>Issue</th>
+          <th>Plan</th>
+          <th>Baseline</th>
+          <th>After</th>
+        </tr>
+        <tr>
+          <td>Contrast</td>
+          <td>Gray text on light BG</td>
+          <td>Darken text color</td>
+          <td>3.5:1 (Fail)</td>
+          <td>12:1 (Pass)</td>
+        </tr>
+        <tr>
+          <td>Navigation</td>
+          <td>#contact link broken</td>
+          <td>Add id="contact" to footer</td>
+          <td>Did nothing</td>
+          <td>Jumps down</td>
+        </tr>
+        <tr>
+          <td>Typography</td>
+          <td>25px font / text wall</td>
+          <td>Set 18px &amp; split text</td>
+          <td>Unreadable</td>
+          <td>Clean chunks</td>
+        </tr>
+        <tr>
+          <td>Hierarchy</td>
+          <td>Headings squished</td>
+          <td>Add margin to h2</td>
+          <td>Blended in</td>
+          <td>Clear gaps</td>
+        </tr>
+        <tr>
+          <td>Feedback</td>
+          <td>No tab outline</td>
+          <td>Add a:focus rule</td>
+          <td>No border</td>
+          <td>Blue box</td>
+        </tr>
+      </table>
+      <p><strong>Two strengths:</strong> (1) Clear &lt;h2&gt; sectioning. (2) Top nav bar stays accessible.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Minnesota State University Moorhead &mdash; CSIS 241</p>
+  </footer>
+
+</body>
+</html>

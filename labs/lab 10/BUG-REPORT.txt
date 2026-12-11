@@ -1,0 +1,28 @@
+COPPERLINE / LAB 10 DEBUG REPORT
+
+BUG 1 — CRASH
+Expected behavior: lineStatus updates from "STANDBY" to "RUNNING" and logs without errors.
+What actually happened (Console): Uncaught TypeError: Assignment to constant variable. at script.js:11
+Cause: lineStatus was declared with const on line 10 instead of let, preventing reassignment on line 11.
+Smallest fix: Changed const lineStatus = "STANDBY"; to let lineStatus = "STANDBY"; on line 10.
+Retest result: Refreshed debug.html in Chrome; Console logged Line status: RUNNING with no errors.
+
+BUG 2 — WRONG RESULT
+Expected behavior: Efficiency logs as 80% (48 / 60 * 100).
+What actually happened (Console): Efficiency logged as 125%.
+Cause: Line 13 divided targetPerMinute (60) by actualPerMinute (48) instead of actualPerMinute by targetPerMinute.
+Smallest fix: Changed Math.round(targetPerMinute / actualPerMinute * 100) to Math.round(actualPerMinute / targetPerMinute * 100) on line 13.
+Retest result: Refreshed debug.html in Chrome; Console logged Product: Rotors, Line status: RUNNING, Output: 48 / 60 per minute, and Efficiency: 80%.
+
+PROFICIENT — MANUAL ACCESSIBILITY CHECKS
+Check + how you tested                  Result (pass / issue, with evidence)
+1. Keyboard reachability of the three mode buttons: Pressed Tab repeatedly from the top of index.html in Chrome. -> Pass: Focus landed on ECO, STANDARD, and OVERCLOCK buttons in order because all three are native <button> elements.
+2. Visible keyboard focus: Observed each button while pressing Tab in Chrome. -> Pass: Each button displayed a visible focus outline when tabbed to.
+3. Machine diagram alternative text: Inspected <img src="machine-diagram.svg"> in index.html / DevTools Elements panel. -> Issue: The <img> tag has no alt attribute.
+4. Heading order: Checked all heading tags in index.html from top to bottom. -> Pass: Starts with one <h1> ("Production Control") followed by three <h2> elements ("Rotor Assembly", "Power Modes", "Machine Status") with no skipped levels.
+
+ADVANCED — CONTROL BUTTON TESTS
+Eco click: expected / actual: Expected ECO MODE, 45 MW, and eco indicator light / Actual: Displayed ECO MODE, 45 MW, and mode-light updated to eco.
+Standard click: expected / actual: Expected STANDARD MODE, 72 MW, and standard indicator light / Actual: Displayed STANDARD MODE, 72 MW, and mode-light updated to standard.
+Overclock click: expected / actual: Expected OVERCLOCK MODE, 112 MW, and overclock indicator light / Actual: Displayed OVERCLOCK MODE, 112 MW, and mode-light updated to overclock.
+Switch modes without refreshing: expected / actual: Expected status label, MW value, and indicator light to update immediately on each subsequent click without page reload / Actual: Clicking between Overclock, Eco, and Standard updated all three elements immediately with no errors.

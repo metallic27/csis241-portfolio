@@ -1,0 +1,336 @@
+/* Global reset so padding and borders stay inside element dimensions */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base page background and font matching index.html */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #111111;
+}
+
+/* Top navigation bar matching index.html navbar */
+.site-header {
+  background-color: #111111;
+  border-bottom: 1px solid #2b2b2b;
+  padding: 1.1rem 2rem;
+}
+
+/* Center nav container and align brand left, links right */
+.main-nav {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand,
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* Highlight active page link and hover state in orange */
+.nav-links a[aria-current="page"],
+.nav-links a:hover {
+  color: orange;
+}
+
+/* Keyboard focus outline for accessibility */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid orange;
+  outline-offset: 2px;
+}
+
+/* Concert banner */
+.concert-banner {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 1.25rem 2rem;
+  border-bottom: 3px solid orange;
+}
+
+/* Two-column grid: 180px image on the left, concert details on the right */
+.banner-inner {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+/* Shift focal point toward the top of the photo so heads aren't cut off */
+.banner-inner img {
+  width: 100%;
+  height: 105px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 6px;
+}
+
+/* Orange tour or city badge matching index.html accent */
+.banner-badge {
+  display: inline-block;
+  background-color: orange;
+  color: #111111;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.banner-info h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0.15rem;
+  text-transform: capitalize;
+}
+
+.banner-datetime {
+  color: #e5e5e5;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.banner-venue {
+  color: #b3b3b3;
+  font-size: 0.88rem;
+}
+
+/* Stack banner image above text on narrow screens */
+@media (max-width: 680px) {
+  .banner-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Main booking layout: map column + 320px cart sidebar */
+.booking-grid {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.map-box {
+  max-width: 540px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* White card container for the arena map matching index.html concert cards */
+.arena-map {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  gap: 8px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px 20px 60px 60px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  margin: 1rem 0;
+}
+
+/* Span stage and rear sections across all 3 columns */
+.stage,
+.rear {
+  grid-column: 1 / -1;
+}
+
+/* Dark stage banner with orange border and text */
+.stage {
+  background: #111111;
+  border: 2px solid orange;
+  color: orange;
+  font-weight: bold;
+  letter-spacing: 0.2em;
+  padding: 12px;
+  border-radius: 8px 8px 30px 30px;
+}
+
+/* Default styling for clickable section buttons matching index.html Buy Ticket buttons */
+.sec {
+  background: #111111;
+  color: #ffffff;
+  border: none;
+  padding: 16px 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Angle the left and right wings inward toward the floor */
+.left  { clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%); }
+.right { clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 90%); }
+.floor { min-height: 100px; }
+
+/* Section button hover (orange), selected (green), and sold-out (light gray) states */
+.sec:hover:not(:disabled) { background: orange; color: #111111; }
+.sec.selected             { background: #16a34a; color: #ffffff; }
+.sec:disabled             { background: #d1d5db; color: #6b7280; cursor: not-allowed; }
+
+/* Live readout text beneath the map */
+#map-readout {
+  font-weight: bold;
+  color: #111111;
+}
+
+/* Disclaimer box styling */
+.disclaimer {
+  font-size: 0.75rem;
+  color: #666666;
+  margin-top: 1.5rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.disclaimer hr {
+  border: none;
+  border-top: 1px solid #d1d5db;
+  margin-bottom: 0.75rem;
+}
+
+.disclaimer h3 {
+  color: #111111;
+  margin-bottom: 0.35rem;
+}
+
+.disclaimer p {
+  margin-bottom: 0.35rem;
+}
+
+/* White card sticky ticket cart sidebar matching index.html cards */
+aside {
+  position: sticky;
+  top: 1.5rem;
+  background-color: #ffffff;
+  color: #111111;
+  padding: 1.25rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.ticket-cart-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+}
+
+/* Push total and confirm button toward the bottom of the cart */
+#ticket-list {
+  flex-grow: 1;
+  list-style: none;
+}
+
+/* Individual cart item row */
+#ticket-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+}
+
+/* Quantity + and - buttons inside the cart */
+#ticket-list button {
+  background: #111111;
+  color: #ffffff;
+  border: none;
+  padding: 2px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+#ticket-list button:hover {
+  background: orange;
+  color: #111111;
+}
+
+.total-row {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #111111;
+}
+
+aside hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 0.75rem 0;
+}
+
+/* Orange Confirm purchase button matching index.html hero-btn */
+#confirm-button {
+  width: 100%;
+  padding: 0.65rem;
+  background: orange;
+  color: #111111;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#confirm-button:hover {
+  background: #111111;
+  color: #ffffff;
+}
+
+/* Hide message element when empty */
+#cart-message:empty {
+  display: none;
+}
+
+#cart-message:not(:empty) {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Stack cart below map on tablets and phones */
+@media (max-width: 900px) {
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  aside {
+    position: static;
+  }
+}
+
+/* Stack arena sections into 1 column on narrow phones */
+@media (max-width: 550px) {
+  .arena-map {
+    grid-template-columns: 1fr;
+    border-radius: 16px;
+  }
+
+  .left,
+  .right {
+    clip-path: none;
+  }
+}
+
+/* Yellow highlight on "Hub" */
+.brand .hub {
+    color: #facc15;
+}

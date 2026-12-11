@@ -1,0 +1,24 @@
+// ADVANCED ONLY: append this BELOW your fixed telemetry and accessibility logs.
+// The button listeners and page selectors are provided; you write the decisions.
+
+const modeReadout = document.querySelector("#mode-readout");
+const powerReadout = document.querySelector("#power-readout");
+const modeLight = document.querySelector("#mode-light");
+
+function setPowerMode(mode) {
+  let label = "";
+  let megawatts = 0;
+
+  // TODO: Use if / else if / else to set label and megawatts.
+  // eco       -> "ECO MODE",        45
+  // standard  -> "STANDARD MODE",   72
+  // overclock -> "OVERCLOCK MODE", 112
+
+  modeReadout.textContent = label;
+  powerReadout.textContent = megawatts + " MW";
+  modeLight.dataset.mode = mode;
+}
+
+document.querySelector("#eco-button").addEventListener("click", () => setPowerMode("eco"));
+document.querySelector("#standard-button").addEventListener("click", () => setPowerMode("standard"));
+document.querySelector("#overclock-button").addEventListener("click", () => setPowerMode("overclock"));
